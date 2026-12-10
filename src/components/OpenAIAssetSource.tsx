@@ -75,8 +75,6 @@ export default function ImagePlugin(props: AssetSourceComponentProps & {API_KEY:
               placeholder="Cats Driving Boat"
               value={prompt}
               onChange={handlePromptChange}
-              onResize={undefined}
-              onResizeCapture={undefined}
             />
           </Flex>
           <Stack padding={2} />

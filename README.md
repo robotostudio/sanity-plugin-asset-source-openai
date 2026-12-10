@@ -1,6 +1,6 @@
 # sanity-plugin-asset-source-openai
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin. For Studio v3, use version 1.x.
 
 ## Installation
 
